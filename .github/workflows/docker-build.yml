@@ -52,6 +52,8 @@ jobs:
       - uses: geode-sdk/build-geode-mod-docker@v1
         with:
           target: ${{ matrix.config.target }}
+          bindings: RayDeeUx/bindings
+          bindings-ref: "FollowRewardPageOnSpecialItem"
           build-config: RelWithDebInfo
           export-debug: true
           upload: true
